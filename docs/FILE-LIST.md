@@ -1,0 +1,76 @@
+# Complete extraction inventory
+
+Paths are relative to the repository root. No build output, runtime state,
+captured fixture or existing Git metadata belongs in this list.
+
+The existing CMC implementation is reused under the public namespace.
+Host contracts, dependency registration, the database context/fresh migration,
+Telegram options and candidate adapter are standalone boundary replacements.
+The CMC sender retains the CMC routing/delivery flow without private rendering.
+Market Integrity options are trimmed to acquisition/normalization settings.
+Tests contain only synthetic responses and host implementations.
+
+## Files
+
+- [.gitignore](../.gitignore)
+- [appsettings.example.json](../appsettings.example.json)
+- [BearTrap.CmcIntegration.sln](../BearTrap.CmcIntegration.sln)
+- [docs/architecture.md](../docs/architecture.md)
+- [docs/endpoints.md](../docs/endpoints.md)
+- [docs/FILE-LIST.md](../docs/FILE-LIST.md)
+- [docs/validation.md](../docs/validation.md)
+- [README.md](../README.md)
+- [src/BearTrap.CmcIntegration/AssemblyInfo.cs](../src/BearTrap.CmcIntegration/AssemblyInfo.cs)
+- [src/BearTrap.CmcIntegration/BearTrap.CmcIntegration.csproj](../src/BearTrap.CmcIntegration/BearTrap.CmcIntegration.csproj)
+- [src/BearTrap.CmcIntegration/Contracts/HostContracts.cs](../src/BearTrap.CmcIntegration/Contracts/HostContracts.cs)
+- [src/BearTrap.CmcIntegration/Data/CmcDbContext.cs](../src/BearTrap.CmcIntegration/Data/CmcDbContext.cs)
+- [src/BearTrap.CmcIntegration/Data/Entities/ScannerTelegramDeliveryEntity.cs](../src/BearTrap.CmcIntegration/Data/Entities/ScannerTelegramDeliveryEntity.cs)
+- [src/BearTrap.CmcIntegration/Data/Migrations/20261209000100_InitialCmcState.cs](../src/BearTrap.CmcIntegration/Data/Migrations/20261209000100_InitialCmcState.cs)
+- [src/BearTrap.CmcIntegration/DependencyInjection/CmcServiceCollectionExtensions.cs](../src/BearTrap.CmcIntegration/DependencyInjection/CmcServiceCollectionExtensions.cs)
+- [src/BearTrap.CmcIntegration/Domain/TokenAddressNormalizer.cs](../src/BearTrap.CmcIntegration/Domain/TokenAddressNormalizer.cs)
+- [src/BearTrap.CmcIntegration/GlobalUsings.cs](../src/BearTrap.CmcIntegration/GlobalUsings.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/Cmc/CmcApiOptions.cs](../src/BearTrap.CmcIntegration/Infrastructure/Cmc/CmcApiOptions.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/Cmc/CmcKeyInfoClient.cs](../src/BearTrap.CmcIntegration/Infrastructure/Cmc/CmcKeyInfoClient.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/Cmc/CmcOfflineMode.cs](../src/BearTrap.CmcIntegration/Infrastructure/Cmc/CmcOfflineMode.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/Cmc/CmcRequestRateLimiter.cs](../src/BearTrap.CmcIntegration/Infrastructure/Cmc/CmcRequestRateLimiter.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/BuyingMomentumScanner.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/BuyingMomentumScanner.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcAutomaticScanBudgetStore.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcAutomaticScanBudgetStore.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcAutomaticScanner.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcAutomaticScanner.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcAutomaticScannerDiagnostics.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcAutomaticScannerDiagnostics.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcDiscoveryClient.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcDiscoveryClient.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcDiscoveryModels.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcDiscoveryModels.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcDiscoveryOptions.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcDiscoveryOptions.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcDiscoveryService.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcDiscoveryService.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcMarketActivityMetrics.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcMarketActivityMetrics.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcPublicScanBudgetStore.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/CmcPublicScanBudgetStore.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/FlapPortalCustodyVerifier.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/FlapPortalCustodyVerifier.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/HostCandidateProcessor.cs](../src/BearTrap.CmcIntegration/Infrastructure/CmcDiscovery/HostCandidateProcessor.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcAcquisitionUsage.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcAcquisitionUsage.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcBudgetCoordinator.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcBudgetCoordinator.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcEvidenceClients.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcEvidenceClients.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcEvidenceModels.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcEvidenceModels.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcEvidenceService.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcEvidenceService.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcExactAmount.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcExactAmount.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcFixtureCaptureService.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcFixtureCaptureService.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcHolderEvidenceSnapshot.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcHolderEvidenceSnapshot.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcHolderNormalizationModels.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcHolderNormalizationModels.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcHolderNormalizer.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcHolderNormalizer.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcIntegrityTransport.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcIntegrityTransport.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcMarketActivityEvidenceService.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcMarketActivityEvidenceService.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcNormalizedTransactions.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcNormalizedTransactions.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcTokenDetailClient.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcTokenDetailClient.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcTransactionNormalizer.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcTransactionNormalizer.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcUsageBudgetService.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/CmcUsageBudgetService.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/MarketIntegrityOfflineFixtureService.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/MarketIntegrityOfflineFixtureService.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/MarketIntegrityOptions.cs](../src/BearTrap.CmcIntegration/Infrastructure/MarketIntegrity/MarketIntegrityOptions.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/Rpc/RpcRequestBudget.cs](../src/BearTrap.CmcIntegration/Infrastructure/Rpc/RpcRequestBudget.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/Telegram/CmcTelegramOptions.cs](../src/BearTrap.CmcIntegration/Infrastructure/Telegram/CmcTelegramOptions.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/Telegram/CmcTelegramSender.cs](../src/BearTrap.CmcIntegration/Infrastructure/Telegram/CmcTelegramSender.cs)
+- [src/BearTrap.CmcIntegration/Infrastructure/Telegram/ScannerTelegramDeliveryStore.cs](../src/BearTrap.CmcIntegration/Infrastructure/Telegram/ScannerTelegramDeliveryStore.cs)
+- [tests/BearTrap.CmcIntegration.Tests/BearTrap.CmcIntegration.Tests.csproj](../tests/BearTrap.CmcIntegration.Tests/BearTrap.CmcIntegration.Tests.csproj)
+- [tests/BearTrap.CmcIntegration.Tests/CmcDiscoveryClientTests.cs](../tests/BearTrap.CmcIntegration.Tests/CmcDiscoveryClientTests.cs)
+- [tests/BearTrap.CmcIntegration.Tests/CmcDiscoveryServiceTests.cs](../tests/BearTrap.CmcIntegration.Tests/CmcDiscoveryServiceTests.cs)
+- [tests/BearTrap.CmcIntegration.Tests/CmcTransactionNormalizerTests.cs](../tests/BearTrap.CmcIntegration.Tests/CmcTransactionNormalizerTests.cs)
+- [tests/BearTrap.CmcIntegration.Tests/IntegrationTests.cs](../tests/BearTrap.CmcIntegration.Tests/IntegrationTests.cs)
+- [tests/BearTrap.CmcIntegration.Tests/RecordingDiagnosticsLogger.cs](../tests/BearTrap.CmcIntegration.Tests/RecordingDiagnosticsLogger.cs)
+- [tools/Review-PublicContent.ps1](../tools/Review-PublicContent.ps1)
